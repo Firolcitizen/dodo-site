@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dodo chel</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <img onclick="say_dodo()" class="dodo_logo" src="dodo_logo2.png" alt = 'dodo_image'>
+    <button class="button-9" id="button_sound" onclick="music_checker()">Включить деньги мне плати</button>
+<script>
+    const audio = new Audio("dengi.mp3");
+    function music_checker(){      
+        const btn = document.getElementById("button_sound");
+        if (btn.textContent === "Включить деньги мне плати"){
+            btn.textContent = "Выключить деньги мне плати";
+            audio.play();
+        }  else{
+            btn.textContent = "Включить деньги мне плати";
+            audio.pause();
+        }       
+    }
+    function say_dodo(){
+        const dodo = new Audio("dodopizza.mp3");
+        dodo.play()
+    }
+</script>
+</body>
+</html>
